@@ -1,0 +1,31 @@
+[project]
+name = "forage"
+version = "1.0.0"
+description = "Surveillez le niveau d’eau de votre bonbonne avec une jauge circulaire connectée à un ESP32."
+requires-python = ">=3.12"
+authors = [
+    { name = "Moubine Megas", email = "moubinemegas@gmail.com" }
+]
+dependencies = [
+    "flet",
+    "httpx2",
+    "flet-audio"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli",
+    "flet-desktop",
+    "flet-web"
+]
+
+[tool.flet.metadata]
+title = "Forage"
+
+[tool.flet]
+org = "dev.flet"
+company = "Moubine Megas"
+copyright = "Copyright (C) 2026 by Moubine Megas"
+
+[tool.flet.app]
+path = "src"
